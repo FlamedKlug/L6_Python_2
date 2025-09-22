@@ -92,6 +92,7 @@ def test_readable_function():
 
 def print_func_name(*args):
     func, *func_args = args
+    print(func.replace('_', ' ').title() + ' [' + ', '.join(func_args) + ']')
     return func.replace('_', ' ').title() + ' [' + ', '.join(func_args) + ']'
 
 
